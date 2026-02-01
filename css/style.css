@@ -1,0 +1,195 @@
+* {
+    box-sizing: border-box;
+}
+
+/* ------------------ GLOBAL RESET ------------------ */
+*,
+*::before,
+*::after {
+    box-sizing: border-box; /* ✅ CRITICAL mobile fix */
+}
+
+/* ------------------ General Body ------------------ */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to bottom, #dbfdfa, #fff);
+    color: #333;
+    overflow-x: hidden; /* ✅ prevent right cut */
+}
+
+/* ------------------ Header ------------------ */
+header {
+    background: linear-gradient(to right, #fff 25%, #e9fbfc, #9dffff);
+    padding: 60px 180px;
+    text-align: center;
+    color: rgb(4, 4, 4);
+    box-shadow: 0 6px 8px rgba(0, 0, 0, 0.255);
+    border-radius: 60px;
+}
+
+header .logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+header .logo img {
+    width: 150px;
+    height: 150px;
+    border-radius: 200px;
+    box-shadow: 0 5px 5px rgba(9, 9, 9, 0.718);
+}
+
+header .logo h1 {
+    font-size: 4rem;
+    letter-spacing: 2px;
+}
+
+/* ------------------ Container ------------------ */
+.container-2 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 55px 0;
+}
+
+.tagline {
+    background: linear-gradient(to right, #a5fff7 , #fff 50%);
+    padding: 7px 47px;
+    font-family: cursive;
+    font-size: 1.15rem;
+    border-radius: 200px;
+    text-align: center;
+    box-shadow: 0 5px 5px rgba(9, 9, 9, 0.318);
+}
+
+/* ------------------ Main ------------------ */
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 18px; /* ✅ smaller side margin */
+    gap: 35px;
+    width: 100%;
+}
+
+/* ------------------ Converter ------------------ */
+.converter-container {
+    background: #fff;
+    padding: 50px;
+    align-self: center;
+    border: 2px solid #00e7fc;
+    border-radius: 10px;
+    box-shadow: 0 12px 20px rgba(0, 0, 0, 0.374);
+    width: 800px;
+    max-width: 104%;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* ------------------ Inputs ------------------ */
+input,
+select {
+    width: 100%;
+    padding: 16px;
+    margin: 12px 0;
+    border-radius: 14px;
+    border: 2.5px solid #060606;
+    font-size: 1.2rem;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.98);
+}
+
+/* ------------------ COLOR INPUT FIX ------------------ */
+input[type="color"] {
+    height: 60px;              /* ✅ visible color box */
+    padding: 6px;              /* ✅ remove thin line issue */
+    cursor: pointer;
+}
+
+/* ------------------ Button ------------------ */
+#convert-btn {
+    background: linear-gradient(135deg, #6c6868, #000);
+    color: white;
+    padding: 20px 32px;
+    font-size: 1.5rem;
+    border-radius: 12px;
+    cursor: pointer;
+    margin-top: 40px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.597);
+    width: 100%;
+}
+
+/* ------------------ Result ------------------ */
+.result-container {
+    display: none;
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    width: 800px;
+    max-width: 100%;
+    text-align: center;
+}
+
+/* ------------------ Download ------------------ */
+#apk-download {
+    display: inline-block;
+    margin-top: 10px;
+    background: #0062ff;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 10px;
+}
+
+/* ------------------ MOBILE FIXES ------------------ */
+@media (max-width: 768px) {
+
+    header {
+        padding: 30px 20px;
+        border-radius: 30px;
+    }
+
+    header .logo {
+        flex-direction: column;
+    }
+
+    header .logo img {
+        width: 100px;
+        height: 100px;
+    }
+
+    header .logo h1 {
+        font-size: 2.4rem;
+        text-align: center;
+    }
+
+    .tagline {
+        padding: 8px 14px;
+        font-size: 0.6rem;
+    }
+
+     .converter-container {
+        margin: 0 auto;
+     }
+
+    .converter-container,
+    .result-container {
+        padding: 24px;
+        width: 100%;
+    }
+
+    input,
+    select {
+        font-size: 1rem;
+    }
+
+    input[type="color"] {
+        height: 52px;
+    }
+
+    #convert-btn {
+        font-size: 1.2rem;
+    }
+}
